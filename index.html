@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agência de Bolso: pare de fazer tudo sozinho</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap">
+
+<style>
+body.abv{margin:0;background:#0E1B33;color:#fff;font:400 17px/1.6 Poppins,sans-serif;text-align:center}
+.abv main{max-width:680px;margin:auto;padding:28px 20px 60px}
+.abv img.s{width:72px}
+.abv h1,.abv h2{font-family:Poppins,sans-serif;color:#fff;font-weight:800;line-height:1.15;margin:12px 0}
+.abv h1{font-size:clamp(32px,8vw,52px)}
+.abv h2{font-size:26px;margin-top:56px}
+.abv .v{position:relative;width:min(100%,360px);margin:24px auto}
+.abv video{display:block;width:100%;aspect-ratio:9/16;border-radius:24px;border:4px solid #345496;box-sizing:border-box}
+.abv .play{position:absolute;left:50%;bottom:18%;transform:translateX(-50%);white-space:nowrap;border:0;border-radius:99px;padding:14px 24px;background:#FFC400;color:#0E1B33;font:600 16px Poppins,sans-serif;cursor:pointer}
+.abv .btn{display:block;background:#FFC400;color:#0E1B33;font-weight:800;font-size:19px;text-decoration:none;padding:18px;border-radius:14px;margin:20px 0}
+.abv .btn:focus-visible,.abv .play:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.abv ol,.abv ul,.abv details{text-align:left}
+.abv li{margin-bottom:12px}
+.abv .box{background:#fff;color:#0E1B33;border-radius:18px;padding:8px 24px;text-align:left}
+.abv details{border-bottom:1px solid #345496;padding:14px 0}
+.abv summary{font-weight:600;cursor:pointer}
+.abv small{display:block;margin-top:40px;opacity:.75}
+.abv [hidden]{display:none}
+</style></head>
+<body class="abv"><main>
+<img class="s" src="assets/simbolo.png" alt="Agência de Bolso">
+<h1>Pare de fazer tudo sozinho.</h1>
+<p>12 agentes de IA preparam o seu marketing dentro do Claude. Você aprova ou pede ajuste.</p>
+<div class="v">
+<video id="vsl" playsinline controls preload="metadata" poster="assets/capa.jpg" src="assets/vsl.mp4"></video>
+<button class="play" type="button">▶ Assistir com som</button>
+</div>
+<div id="cta" hidden><a class="btn" href="https://pay.hotmart.com/SEU-CODIGO">Quero minha agência por R$ 299,90</a><p>Pagamento único. 7 dias para pedir reembolso.</p></div>
+<noscript><a class="btn" href="https://pay.hotmart.com/SEU-CODIGO">Quero minha agência por R$ 299,90</a></noscript>
+
+<h2>Como funciona</h2>
+<ol>
+<li><b>Estratégia:</b> o Diretor pergunta sobre o seu negócio e a equipe prepara público, ângulo e textos.</li>
+<li><b>Criação:</b> roteiros de vídeo, carrossel e página de vendas.</li>
+<li><b>Operação:</b> plano de redes sociais, de tráfego e respostas para clientes.</li>
+</ol>
+
+<h2>Antes de comprar, saiba</h2>
+<div class="box"><ul>
+<li>Os agentes são inteligência artificial, não pessoas.</li>
+<li>Você precisa de uma conta no Claude, e os limites de uso dependem do seu plano.</li>
+<li>Você grava, publica e sobe os anúncios. A verba não está incluída.</li>
+<li>Não há garantia de vendas.</li>
+</ul></div>
+
+<h2>Perguntas frequentes</h2>
+<details><summary>Preciso entender de marketing?</summary><p>Não. O Diretor faz perguntas simples.</p></details>
+<details><summary>Funciona no plano grátis do Claude?</summary><p>A instalação é aceita, mas o limite de uso é menor.</p></details>
+<details><summary>Ele publica por mim?</summary><p>Não. Ele prepara o material e orienta.</p></details>
+
+<a class="btn" href="https://pay.hotmart.com/SEU-CODIGO">Quero minha agência por R$ 299,90</a>
+<small>Produto independente, sem vínculo com a Anthropic, criadora do Claude. Personagens ilustrativos criados com IA.</small>
+</main>
+<script>
+(function(){
+var v=document.getElementById('vsl'),p=document.querySelector('.play'),c=document.getElementById('cta'),s=20;
+p.onclick=function(){v.play()};
+v.addEventListener('play',function(){p.hidden=true});
+v.addEventListener('timeupdate',function(){if(v.currentTime>=Math.min(s,v.duration-1))c.hidden=false});
+v.addEventListener('error',function(){c.hidden=false});
+})();
+</script>
+</body></html>
